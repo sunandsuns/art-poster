@@ -1,0 +1,7 @@
+interface:
+  display_name: "艺术海报设计与精修"
+  short_description: "从参考图和主题提炼构图，统一素材画风，完成海报设计与分层精修"
+  default_prompt: "用 $art-poster 根据我的主题、素材和参考图设计海报，保留已确认的要求并交付成稿。"
+
+policy:
+  allow_implicit_invocation: true
